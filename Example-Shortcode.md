@@ -32,7 +32,7 @@ function combo_discount_notice_shortcode($atts)
     $coupon = new WC_Coupon($coupon_code);
 
     // Check if the coupon is valid
-    if (!$coupon->get_id() || !$coupon->is_valid()) {
+    if (!$coupon->get_id()) {
         return ''; // Display nothing if the coupon is invalid
     }
 

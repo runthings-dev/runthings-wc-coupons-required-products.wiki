@@ -1,4 +1,4 @@
-This is an example shortcode that can be used to promote your special offer on the affected products.
+This is an example shortcode that can be used to promote your special offer on the applicable products.
 
 Just put the code in your `functions.php` and customise it as needed.
 
